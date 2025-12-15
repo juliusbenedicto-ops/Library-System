@@ -1,0 +1,213 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+}
+
+/* Main container */
+.container {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+}
+
+/* Left panel - Logo side */
+.left-panel {
+    flex: 1;
+    background-color: #e0b573;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.left-panel .logo h1 {
+    font-size: 8rem;
+    color: #5a2d00;
+    font-weight: 700;
+}
+
+.left-panel .logo span {
+    color: #8b4513;
+    font-weight: 400;
+}
+
+/* Right panel - Form side */
+.right-panel {
+    flex: 1;
+    background-color: #f5f5f5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+/* Login box */
+.login-box {
+    background-color: #e0b573;
+    padding: 3rem 2.5rem;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* Small logo on form */
+.logo-small h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #5a2d00;
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+}
+
+.logo-small span {
+    color: #422100;
+    font-weight: 400;
+}
+
+/* Login header */
+.login-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.login-header h3 {
+    font-size: 1.8rem;
+    color: #000;
+    margin-bottom: 0.5rem;
+}
+
+.login-header p {
+    font-size: 0.95rem;
+    color: #333;
+}
+
+/* Form styling */
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #000;
+    margin-bottom: 0.5rem;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.9rem 1rem;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    background-color: #fff;
+    color: #333;
+    font-family: 'Poppins', sans-serif;
+}
+
+.form-group input:focus {
+    outline: 2px solid #8b4513;
+}
+
+.form-group input::placeholder {
+    color: #999;
+}
+
+/* Login button */
+.btn-login {
+    width: 100%;
+    padding: 0.9rem;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 1rem;
+    font-family: 'Poppins', sans-serif;
+    transition: background-color 0.3s ease;
+}
+
+.btn-login:hover {
+    background-color: #222;
+}
+
+/* Create account link */
+.create-account {
+    text-align: center;
+    margin-top: 1.5rem;
+}
+
+.create-account a {
+    color: #422100;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.create-account a:hover {
+    color: #000;
+    text-decoration: underline;
+}
+
+/* Error message */
+.error-message {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 0.8rem;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+    border: 1px solid #f5c6cb;
+}
+
+/* Success message */
+.success-message {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 0.8rem;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+    border: 1px solid #c3e6cb;
+}
+
+/* Responsive design */
+@media (max-width: 968px) {
+    .container {
+        flex-direction: column;
+    }
+    
+    .left-panel {
+        flex: 0.3;
+    }
+    
+    .left-panel .logo h1 {
+        font-size: 4rem;
+    }
+    
+    .right-panel {
+        flex: 1;
+    }
+}
+
+@media (max-width: 568px) {
+    .left-panel {
+        display: none;
+    }
+    
+    .login-box {
+        padding: 2rem 1.5rem;
+    }
+}

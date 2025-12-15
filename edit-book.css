@@ -1,0 +1,401 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jomhuria:wght@400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Joan:wght@400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lalezar:wght@400&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #F5E6D3;
+    overflow-x: hidden;
+    min-height: 100vh;
+    padding-bottom: 50px;
+}
+
+/* Header Styles */
+.header {
+    background: linear-gradient(135deg, #E2B977 0%, #D4A564 100%);
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    height: 70px;
+    box-shadow: 0 2px 10px rgba(66, 33, 0, 0.15);
+}
+
+.header ion-icon {
+    font-size: 38px;
+    color: #6F3700;
+    margin-right: 10px;
+}
+
+.header-staff {
+    display: flex;
+    align-items: center;
+}
+
+.header-staff span h3 {
+    font-family: 'Lalezar', cursive;
+    color: #6F3700;
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.logo h3 {
+    font-size: 60px;
+    font-weight: bold;
+    font-family: 'Jomhuria', cursive;
+    color: #6F3700;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.logo h3 span {
+    font-family: 'Joan', serif;
+    color: #B2661A;
+    font-size: 28px;
+}
+
+/* Page Header / Title Bar */
+.page-header {
+    margin-top: 70px;
+    padding: 20px 30px;
+}
+
+.back-btn {
+    background: linear-gradient(135deg, #422100 0%, #5a2d00 100%);
+    padding: 18px 25px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(66, 33, 0, 0.3);
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(66, 33, 0, 0.4);
+}
+
+.back-btn:hover i {
+    transform: translateX(-5px);
+}
+
+.back-btn i {
+    font-size: 24px;
+    color: #FFD89A;
+    margin-right: 18px;
+    transition: transform 0.3s ease;
+}
+
+.back-btn span {
+    font-size: 24px;
+    font-weight: 700;
+    color: #FFD89A;
+    letter-spacing: 3px;
+    font-family: 'Poppins', sans-serif;
+    text-transform: uppercase;
+}
+
+/* Notice Box Styles */
+.notice {
+    margin: 0 30px 25px 30px;
+    background: linear-gradient(135deg, #E8E8E8 0%, #D9D9D9 100%);
+    padding: 16px 22px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    border: 1px solid #C0C0C0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.notice i {
+    font-size: 26px;
+    color: #555555;
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+
+.notice span {
+    font-size: 15px;
+    color: #333333;
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+/* Content / Form Container */
+.content {
+    margin: 0 30px;
+    background: linear-gradient(180deg, #FFFFFF 0%, #FEFEFE 100%);
+    border: 2px solid #422100;
+    border-radius: 20px;
+    padding: 50px 80px;
+    box-shadow: 0 8px 30px rgba(66, 33, 0, 0.12);
+}
+
+/* Form Rows */
+.h1 {
+    display: flex;
+    align-items: center;
+    margin-bottom: 28px;
+    padding: 8px 0;
+}
+
+.h1 label {
+    font-size: 15px;
+    font-weight: 600;
+    color: #333333;
+    min-width: 140px;
+    flex-shrink: 0;
+    letter-spacing: 0.3px;
+}
+
+.h1 input[type="text"],
+.h1 input[type="number"] {
+    flex: 1;
+    max-width: 500px;
+    padding: 12px 15px;
+    border: 2px solid #E0E0E0;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    outline: none;
+    transition: all 0.3s ease;
+    background-color: #FAFAFA;
+}
+
+.h1 input[type="text"]:hover,
+.h1 input[type="number"]:hover {
+    border-color: #C9A66B;
+    background-color: #FFFFFF;
+}
+
+.h1 input[type="text"]:focus,
+.h1 input[type="number"]:focus {
+    border-color: #422100;
+    background-color: #FFFFFF;
+    box-shadow: 0 0 0 4px rgba(66, 33, 0, 0.1);
+}
+
+/* Remove number input spinners */
+.h1 input[type="number"]::-webkit-outer-spin-button,
+.h1 input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.h1 input[type="number"] {
+    appearance: textfield;
+    max-width: 150px;
+}
+
+/* Select Dropdown Styles */
+.h1 select {
+    flex: 1;
+    max-width: 250px;
+    padding: 12px 40px 12px 15px;
+    border: 2px solid #E0E0E0;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    outline: none;
+    transition: all 0.3s ease;
+    background-color: #FAFAFA;
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23422100' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 18px;
+}
+
+.h1 select:hover {
+    border-color: #C9A66B;
+    background-color: #FFFFFF;
+}
+
+.h1 select:focus {
+    border-color: #422100;
+    background-color: #FFFFFF;
+    box-shadow: 0 0 0 4px rgba(66, 33, 0, 0.1);
+}
+
+.h1 select option {
+    padding: 12px;
+    background-color: #FFFFFF;
+    color: #333333;
+}
+
+/* Navigation / Button Group */
+.nav {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 50px;
+    padding-top: 30px;
+    border-top: 1px solid #F0E6D9;
+}
+
+.nav button {
+    padding: 14px 45px;
+    background: linear-gradient(135deg, #E2B977 0%, #D4A564 100%);
+    color: #422100;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid #422100;
+    font-family: 'Poppins', sans-serif;
+    box-shadow: 0 4px 12px rgba(66, 33, 0, 0.15);
+    letter-spacing: 0.5px;
+}
+
+.nav button:first-child:hover {
+    background: linear-gradient(135deg, #D4A564 0%, #C9976B 100%);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(66, 33, 0, 0.25);
+}
+
+.nav button:last-child:hover {
+    background: linear-gradient(135deg, #422100 0%, #5a2d00 100%);
+    color: #FFD89A;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(66, 33, 0, 0.35);
+}
+
+.nav button:active {
+    transform: translateY(-1px);
+}
+
+/* Add these styles to your edit-book.css file */
+
+/* Success and Error Messages */
+.message {
+    padding: 15px 20px;
+    margin: 20px 30px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.success-message {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.error-message {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    .content {
+        padding: 40px 50px;
+    }
+
+    .h1 label {
+        min-width: 120px;
+    }
+}
+
+@media (max-width: 768px) {
+    .page-header {
+        padding: 15px;
+    }
+
+    .back-btn {
+        padding: 15px 20px;
+    }
+
+    .back-btn span {
+        font-size: 18px;
+        letter-spacing: 2px;
+    }
+
+    .back-btn i {
+        font-size: 20px;
+    }
+
+    .notice {
+        margin: 0 15px 20px 15px;
+        padding: 14px 18px;
+    }
+
+    .notice span {
+        font-size: 14px;
+    }
+
+    .content {
+        margin: 0 15px;
+        padding: 30px 25px;
+        border-radius: 15px;
+    }
+
+    .h1 {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .h1 label {
+        min-width: auto;
+    }
+
+    .h1 input[type="text"],
+    .h1 input[type="number"],
+    .h1 select {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        padding: 10px 15px;
+    }
+
+    .logo h3 {
+        font-size: 45px;
+    }
+
+    .logo h3 span {
+        font-size: 22px;
+    }
+
+    .back-btn span {
+        font-size: 16px;
+        letter-spacing: 1px;
+    }
+}

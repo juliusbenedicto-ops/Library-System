@@ -1,0 +1,125 @@
+
+
+/* LOGIN PAGE */
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Page background */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f9f9f9;
+}
+
+/* Login container */
+.container1 {
+  background-color: #e3b97b; /* tan */
+  width: 480px;   /* larger for 1920x1080 */
+  padding: 50px 40px;
+  border-radius: 14px;
+  box-shadow: 8px 8px 18px rgba(0,0,0,0.25);
+  text-align: center;
+}
+
+/* Logo (TL + Library with span) */
+.logo1 h3 {
+  font-size: 90px;
+  font-weight: 700;
+  color: #5c2e00; /* dark brown for TL */
+  display: inline-block;
+}
+
+.logo1 h3 span {
+  font-size: 50px;
+  font-weight: 500;
+  color: #703c17; /* lighter brown for "ibrary" */
+  margin-left: 5px;
+}
+
+/* Role section */
+.role1 {
+  margin: 25px 0 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.role1 ion-icon {
+  font-size: 50px;
+  color: #2d2d2d;
+}
+
+.role1 h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #222;
+}
+
+/* Login text */
+.login-req h4 {
+  font-size: 26px;
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #000;
+}
+
+.login-req p {
+  font-size: 15px;
+  color: #444;
+  margin-bottom: 25px;
+}
+
+/* Input boxes */
+.email-box, .psw-box {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 6px;
+  font-size: 15px;
+}
+
+.email-box input,
+.psw-box input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+  transition: border 0.2s ease;
+}
+
+.email-box input:focus,
+.psw-box input:focus {
+  border-color: #5c2e00;
+}
+
+/* Login button */
+.log-btn button {
+  width: 120px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: black;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.15s ease;
+}
+
+.log-btn button:hover {
+  background: #333;
+  transform: translateY(-2px);
+}
